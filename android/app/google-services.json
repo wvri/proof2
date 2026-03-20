@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "254311822360",
+    "project_id": "startup-proof",
+    "storage_bucket": "startup-proof.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254311822360:android:0065bc4145949c25793f6d",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmM7C9omr1q88gHsbmUEzL-VAD700u6pQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
